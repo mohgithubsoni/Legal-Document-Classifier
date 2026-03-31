@@ -106,6 +106,98 @@ The last but not least I uesd [wordcloud ](https://github.com/amueller/word_clou
 
 [Complete Guide to Parameter Tuning in XGBoost (with codes in Python)](https://www.analyticsvidhya.com/blog/2016/03/complete-guide-parameter-tuning-xgboost-with-codes-python/)
 
+## 🚀 How to Run This Project
+
+### 🔹 Prerequisites
+Make sure you have the following installed:
+- Python (>= 3.8)
+- pip (Python package manager)
+- Jupyter Notebook / JupyterLab
+
+---
+
+### 🔹 Step 1: Clone the Repository
+```bash
+git clone https://github.com/mohgithubsoni/Legal-Document-Classifier.git
+cd Legal-Document-Classifier
+```
+
+---
+
+### 🔹 Step 2: Create Virtual Environment (Recommended)
+```bash
+python -m venv venv
+```
+
+Activate it:
+
+**Windows:**
+```bash
+venv\Scripts\activate
+```
+
+**Linux/Mac:**
+```bash
+source venv/bin/activate
+```
+
+---
+
+### 🔹 Step 3: Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+If `requirements.txt` is not available:
+```bash
+pip install numpy pandas scikit-learn nltk xgboost matplotlib seaborn pyLDAvis wordcloud lexnlp
+```
+
+---
+
+### 🔹 Step 4: Download NLTK Resources
+Run this once in Python:
+```python
+import nltk
+nltk.download('punkt')
+nltk.download('wordnet')
+nltk.download('stopwords')
+```
+
+---
+
+### 🔹 Step 5: Run the Project
+
+#### ▶️ Text Classification
+```bash
+jupyter notebook Classifier.ipynb
+```
+
+#### ▶️ Topic Modeling
+```bash
+jupyter notebook topic-modeling.ipynb
+```
+
+---
+
+### 🔹 Step 6: Dataset Setup
+- Place dataset files inside the project directory (if not included)
+- Update file paths in notebooks if required
+
+---
+
+### 🔹 Output
+- Model accuracy and evaluation metrics  
+- Predicted labels for unlabeled documents  
+- Topic visualization using PyLDAvis and word clouds  
+
+---
+
+## ⚠️ Notes
+- Training time depends on system performance  
+- Use GridSearchCV for better tuning  
+- GPU is optional but can improve speed for XGBoost  
+
 [Approaching (Almost) Any Machine Learning Problem | Abhishek Thakur](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/ )
 
 [LexNLP: Natural language processing and information extraction for legal   and regulatory texts](https://www.groundai.com/project/lexnlp-natural-language-processing-and-information-extraction-for-legal-and-regulatory-texts/)
